@@ -4,23 +4,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="ist_meta_title">Istețel — engleză și matematică pentru copii | SoftApps</title>
+  <title data-i18n="ist_meta_title">Istețel: Limbi străine și Mate — engleză, spaniolă | SoftApps</title>
   <meta name="description" data-i18n-content="ist_meta_desc"
-    content="Istețel: engleză și matematică pentru copii, în 284 de lecții scurte și 59 de tipuri de exerciții. Merge offline, fără conturi și fără reclame.">
+    content="Istețel: engleză, spaniolă și matematică pentru copii, în română, engleză sau spaniolă. Peste 60 de tipuri de exerciții. Merge offline, fără conturi și fără reclame.">
   <meta name="theme-color" content="#05070f">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SoftApps">
   <meta property="og:locale" content="ro_RO">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:title" content="Istețel — engleză și matematică pentru copii">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:title" content="Istețel: Limbi străine și Mate — engleză, spaniolă, matematică">
   <meta property="og:description"
-    content="Aplicație educativă offline pentru copii: 71 de capitole, 284 de lecții, 59 de tipuri de exerciții. Fără conturi, fără reclame.">
+    content="Aplicație educativă offline pentru copii: engleză, spaniolă și matematică, în română, engleză sau spaniolă. Peste 60 de tipuri de exerciții. Fără conturi, fără reclame.">
   <meta property="og:url" content="https://softsapps.com/istetel/">
   <meta property="og:image" content="https://softsapps.com/assets/istetel/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Istețel — aplicație de engleză și matematică pentru copii">
+  <meta property="og:image:alt" content="Istețel: engleză, spaniolă și mate pentru cei mici">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -35,14 +36,15 @@
   {
     "@context": "https://schema.org",
     "@type": "MobileApplication",
-    "name": "Istețel",
+    "name": "Istețel: Limbi străine și Mate",
+    "alternateName": ["Istețel: Languages & Math", "Istețel: Idiomas y Mates"],
     "applicationCategory": "EducationalApplication",
     "applicationSubCategory": "Education",
     "operatingSystem": "iOS, Android",
     "url": "https://softsapps.com/istetel/",
     "image": "https://softsapps.com/assets/istetel/og-image.png",
-    "description": "Aplicație educativă offline pentru copii. Engleză și matematică prin 284 de lecții scurte și 59 de tipuri de exerciții. Fără conturi, fără reclame, fără urmărire.",
-    "inLanguage": ["ro", "en"],
+    "description": "Aplicație educativă offline pentru copii. Engleză, spaniolă și matematică, în română, engleză sau spaniolă, cu peste 60 de tipuri de exerciții. Fără conturi, fără reclame, fără urmărire.",
+    "inLanguage": ["ro", "en", "es"],
     "typicalAgeRange": "4-11",
     "isFamilyFriendly": true,
     "installUrl": [
@@ -91,7 +93,7 @@
         "name": "Pentru ce vârstă e potrivită aplicația?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Aproximativ 4–11 ani. Primele capitole sunt potrivite pentru preșcolari care recunosc imagini, iar capitolele de la final (fracții, ordinea operațiilor, numere romane) acoperă clasele primare."
+          "text": "Aproximativ 4–11 ani. Primele teme sunt potrivite pentru preșcolari care recunosc imagini, iar temele de la final (fracții, ordinea operațiilor, numere romane) acoperă clasele primare."
         }
       },
       {
@@ -115,7 +117,7 @@
         "name": "Ce limbi sunt disponibile?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Patru cursuri, le schimbi oricând din Setări: română → engleză, engleză → română, doar română și doar engleză. Instrucțiunile apar în prima limbă, răspunsurile și pronunția în a doua."
+          "text": "Aplicația e în română, engleză și spaniolă. Alegi limba aplicației și limba pe care o înveți, iar orice combinație merge, de exemplu engleza de la română sau spaniola de la engleză. Le poți schimba oricând din Setări."
         }
       },
       {
@@ -123,7 +125,15 @@
         "name": "Se mai adaugă lecții?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Da. Adăugăm periodic capitole și lecții noi, atât la matematică, cât și la limba aleasă, prin actualizările din App Store și Google Play. Sunt incluse în plata inițială."
+          "text": "Da. Adăugăm periodic teme și lecții noi, atât la matematică, cât și la limbile din aplicație, prin actualizările din App Store și Google Play. Sunt incluse în plata inițială."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Merge și pe tabletă?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Da. Ecranul aplicației e adaptat pentru tablete, pe iPad și pe tabletele Android."
         }
       },
       {
@@ -335,7 +345,7 @@
     /* numbers strip */
     .ist-stats {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 14px;
       margin-top: 56px;
       width: 100%;
@@ -364,6 +374,26 @@
       color: var(--text-dim);
       font-size: .82rem;
       margin-top: 4px;
+    }
+
+    .ist-banner {
+      width: 100%;
+      max-width: 1040px;
+      margin: 44px auto 0;
+    }
+
+    .ist-banner img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      background: var(--bg-2);
+    }
+
+    .shots-lead {
+      max-width: 760px;
+      margin: 0 auto 34px;
     }
 
     /* screenshot rail */
@@ -563,7 +593,7 @@
       }
 
       .ist-stats {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
       }
     }
 
@@ -632,6 +662,7 @@
       <div class="lang-switch" role="group" data-i18n-aria="lang_aria" aria-label="Limbă">
         <button data-lang="ro" type="button">RO</button>
         <button data-lang="en" type="button">EN</button>
+        <button data-lang="es" type="button">ES</button>
       </div>
       <a class="btn btn-sm btn-back" href="/" data-i18n-aria="ist_home" aria-label="Înapoi la SoftApps">
         <span class="btn-back-icon" aria-hidden="true">←</span>
@@ -646,17 +677,16 @@
     <div class="wrap hero-inner">
       <img class="ist-icon" src="/assets/portfolio/istetel-icon.png" alt="Istețel" width="256" height="256">
       <span class="badge-live-pill" data-i18n="ist_badge">Disponibilă în App Store și Google Play</span>
-      <h1 data-i18n-html="ist_title_html">Istețel — <span class="grad">engleză și matematică pentru copii</span></h1>
-      <p class="hero-sub" data-i18n="ist_sub">Engleză și matematică prin lecții scurte, ca un joc. Complet offline, fără
-        conturi, fără reclame, fără urmărire.</p>
+      <h1 data-i18n-html="ist_title_html">Istețel — <span class="grad">limbi străine și matematică pentru copii</span></h1>
+      <p class="hero-sub" data-i18n="ist_sub">Engleză, spaniolă, matematică. Lecții scurte, ca un joc. Complet offline, fără conturi, fără reclame, fără urmărire.</p>
 
       <div class="courses">
-        <p class="courses-label" data-i18n="ist_courses_label">Alegi cursul din aplicație, oricând:</p>
+        <p class="courses-label" data-i18n="ist_courses_label">Aplicația e în română, engleză și spaniolă. Orice combinație merge, oricând:</p>
         <div class="courses-row">
-          <span class="course"><span class="course-flags">🇷🇴→🇬🇧</span><span data-i18n="ist_c1">Română → engleză</span></span>
-          <span class="course"><span class="course-flags">🇬🇧→🇷🇴</span><span data-i18n="ist_c2">Engleză → română</span></span>
-          <span class="course"><span class="course-flags">🇷🇴</span><span data-i18n="ist_c3">Doar română</span></span>
-          <span class="course"><span class="course-flags">🇬🇧</span><span data-i18n="ist_c4">Doar engleză</span></span>
+          <span class="course"><span class="course-flags">🇷🇴→🇬🇧</span><span data-i18n="ist_c1">Engleză de la română</span></span>
+          <span class="course"><span class="course-flags">🇬🇧→🇪🇸</span><span data-i18n="ist_c2">Spaniolă de la engleză</span></span>
+          <span class="course"><span class="course-flags">🇪🇸→🇷🇴</span><span data-i18n="ist_c3">Română de la spaniolă</span></span>
+          <span class="course"><span data-i18n="ist_c4">Orice altă combinație</span></span>
         </div>
       </div>
 
@@ -683,25 +713,32 @@
 
       <div class="ist-stats">
         <div class="ist-stat">
-          <div class="n">2</div>
-          <div class="l" data-i18n="ist_s1">materii</div>
+          <div class="n">3</div>
+          <div class="l" data-i18n="ist_s1">limbi în aplicație</div>
         </div>
         <div class="ist-stat">
-          <div class="n">71</div>
-          <div class="l" data-i18n="ist_s2">capitole</div>
+          <div class="n">35</div>
+          <div class="l" data-i18n="ist_s2">teme de limbi</div>
         </div>
         <div class="ist-stat">
-          <div class="n">284</div>
-          <div class="l" data-i18n="ist_s3">lecții</div>
+          <div class="n">39</div>
+          <div class="l" data-i18n="ist_s3">teme de matematică</div>
         </div>
         <div class="ist-stat">
-          <div class="n">59</div>
+          <div class="n">60+</div>
           <div class="l" data-i18n="ist_s4">tipuri de exerciții</div>
         </div>
-        <div class="ist-stat">
-          <div class="n">570+</div>
-          <div class="l" data-i18n="ist_s5">cuvinte cu pronunție</div>
-        </div>
+      </div>
+
+      <div class="ist-banner">
+        <picture data-i18n-pic="hero" data-widths="800,1600">
+          <source type="image/avif" data-ext="avif" sizes="(max-width: 1100px) 94vw, 1040px"
+            srcset="/assets/istetel/hero-ro-800.avif 800w, /assets/istetel/hero-ro-1600.avif 1600w">
+          <source type="image/webp" data-ext="webp" sizes="(max-width: 1100px) 94vw, 1040px"
+            srcset="/assets/istetel/hero-ro-800.webp 800w, /assets/istetel/hero-ro-1600.webp 1600w">
+          <img src="/assets/istetel/hero-ro-1600.webp" width="1600" height="686" fetchpriority="high"
+            data-i18n-alt="ist_hero_alt" alt="Istețel: engleză, spaniolă și mate pentru cei mici, în română, engleză și spaniolă">
+        </picture>
       </div>
     </div>
   </section>
@@ -714,16 +751,27 @@
         <h2 data-i18n-html="ist_shots_title_html">Lecții care <span class="grad">par joacă</span></h2>
         <p data-i18n="ist_shots_sub">Aceleași lecții, cu temă luminoasă sau întunecată — copilul alege.</p>
       </div>
+      <div class="shots-lead reveal">
+        <picture data-i18n-pic="search" data-widths="600,1200">
+          <source type="image/avif" data-ext="avif" sizes="(max-width: 800px) 94vw, 760px"
+            srcset="/assets/istetel/search-ro-600.avif 600w, /assets/istetel/search-ro-1200.avif 1200w">
+          <source type="image/webp" data-ext="webp" sizes="(max-width: 800px) 94vw, 760px"
+            srcset="/assets/istetel/search-ro-600.webp 600w, /assets/istetel/search-ro-1200.webp 1200w">
+          <img src="/assets/istetel/search-ro-1200.webp" width="1200" height="800" loading="lazy"
+            style="display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--border)"
+            data-i18n-alt="ist_search_alt" alt="Ecranul principal și un exercițiu din Istețel">
+        </picture>
+      </div>
       <div class="shots reveal" tabindex="0" role="region" data-i18n-aria="ist_shots_aria" aria-label="Capturi de ecran Istețel">
         <figure class="shot">
-          <img src="/assets/istetel/shot-home-en.jpg" alt="Ecranul principal cu capitolele de engleză" loading="lazy"
+          <img src="/assets/istetel/shot-home-en.jpg" alt="Ecranul principal cu temele de limbi" loading="lazy"
             width="480" height="1066">
-          <figcaption data-i18n="ist_shot1">Capitole de engleză, cu progresul săptămânii</figcaption>
+          <figcaption data-i18n="ist_shot1">Teme de limbi, cu progresul săptămânii</figcaption>
         </figure>
         <figure class="shot">
           <img src="/assets/istetel/shot-teach.jpg" alt="Cartonașe cu vehicule în română și engleză" loading="lazy"
             width="480" height="1066">
-          <figcaption data-i18n="ist_shot2">Întâi învață cuvintele, bilingv</figcaption>
+          <figcaption data-i18n="ist_shot2">Întâi învață cuvintele, în două limbi</figcaption>
         </figure>
         <figure class="shot">
           <img src="/assets/istetel/shot-quiz.jpg" alt="Exercițiu: alege cuvântul potrivit pentru imagine"
@@ -782,9 +830,8 @@
         </div>
         <div class="svc reveal">
           <div class="svc-ico">🌍</div>
-          <h3 data-i18n="ist_f3_title">Patru cursuri, le schimbi oricând</h3>
-          <p data-i18n="ist_f3_desc">Română → engleză, engleză → română, doar română sau doar engleză. Instrucțiunile
-            în limba copilului, răspunsurile și pronunția în limba învățată.</p>
+          <h3 data-i18n="ist_f3_title">Trei limbi, orice combinație</h3>
+          <p data-i18n="ist_f3_desc">Aplicația e în română, engleză sau spaniolă, iar limba învățată o alegi separat: de exemplu engleza de la română sau spaniola de la engleză. Poți schimba oricând.</p>
         </div>
         <div class="svc reveal">
           <div class="svc-ico">🔊</div>
@@ -820,17 +867,17 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow" data-i18n="ist_subj_eyebrow">Ce învață</span>
-        <h2 data-i18n-html="ist_subj_title_html">Două materii, <span class="grad">71 de capitole</span></h2>
+        <h2 data-i18n-html="ist_subj_title_html">Limbi și matematică, <span class="grad">de la primele cuvinte la fracții</span></h2>
         <p data-i18n="ist_subj_sub">Conținutul crește odată cu copilul: de la primele cuvinte și numărat, până la
           ordinea operațiilor.</p>
       </div>
       <div class="subj-grid">
         <div class="subj reveal">
           <div class="subj-head"><span class="ico">🔤</span>
-            <h3 data-i18n="ist_subj_en_title">Engleză</h3>
+            <h3 data-i18n="ist_subj_en_title">Limbi străine</h3>
           </div>
-          <p class="subj-meta" data-i18n="ist_subj_en_meta">33 de capitole · 77 de lecții · peste 570 de cuvinte</p>
-          <p class="subj-lead" data-i18n="ist_subj_en_lead">Fiecare capitol începe cu cartonașe bilingve, apoi trece la exerciții: ascultare, ortografie, traducere, propoziții.</p>
+          <p class="subj-meta" data-i18n="ist_subj_en_meta">35 de teme · engleză și spaniolă</p>
+          <p class="subj-lead" data-i18n="ist_subj_en_lead">Fiecare temă începe cu cartonașe în două limbi, apoi trece la exerciții: ascultare, ortografie, traducere, propoziții.</p>
           <div class="chips">
             <span class="chip" data-i18n="ist_t_alphabet">Alfabet</span>
             <span class="chip" data-i18n="ist_t_animals">Animale</span>
@@ -864,8 +911,8 @@
           <div class="subj-head"><span class="ico">➕</span>
             <h3 data-i18n="ist_subj_ma_title">Matematică</h3>
           </div>
-          <p class="subj-meta" data-i18n="ist_subj_ma_meta">38 de capitole · 207 lecții · 5 categorii</p>
-          <p class="subj-lead" data-i18n="ist_subj_ma_lead">Capitolele sunt grupate în Bazele, Operații, Geometrie, Măsurători și Provocări — se deblochează în ritmul copilului.</p>
+          <p class="subj-meta" data-i18n="ist_subj_ma_meta">39 de teme</p>
+          <p class="subj-lead" data-i18n="ist_subj_ma_lead">Temele sunt grupate în Bazele, Operații, Geometrie, Măsurători și Provocări — se deblochează în ritmul copilului.</p>
           <div class="chips">
             <span class="chip chip-grad" data-i18n="ist_g_basics">Bazele</span>
             <span class="chip" data-i18n="ist_t_counting">Numărare</span>
@@ -905,7 +952,7 @@
         <span class="ico">🆕</span>
         <div>
           <h3 data-i18n="ist_upd_title">Lecții noi, periodic</h3>
-          <p data-i18n="ist_upd_desc">Adăugăm periodic capitole și lecții noi la matematică și la limba aleasă, prin actualizări. Sunt incluse în plata inițială, nu se cumpără separat.</p>
+          <p data-i18n="ist_upd_desc">Adăugăm periodic teme și lecții noi la matematică și la limbile din aplicație, prin actualizări. Sunt incluse în plata inițială, nu se cumpără separat.</p>
         </div>
       </div>
     </div>
@@ -916,7 +963,7 @@
     <div class="wrap ex-wrap">
       <div class="section-head reveal">
         <span class="eyebrow" data-i18n="ist_ex_eyebrow">Varietate</span>
-        <h2 data-i18n-html="ist_ex_title_html">59 de tipuri de exerciții, <span class="grad">nu același test repetat</span></h2>
+        <h2 data-i18n-html="ist_ex_title_html">Peste 60 de tipuri de exerciții, <span class="grad">nu același test repetat</span></h2>
         <p data-i18n="ist_ex_sub">Fiecare lecție amestecă mai multe tipuri, ca să nu devină rutină.</p>
       </div>
       <div class="chips reveal">
@@ -943,7 +990,9 @@
         <span class="chip" data-i18n="ist_e21">Calculează restul</span>
         <span class="chip" data-i18n="ist_e22">Fracții vizuale</span>
         <span class="chip" data-i18n="ist_e23">Modele și șiruri</span>
-        <span class="chip chip-grad" data-i18n="ist_e_more">…și încă 36</span>
+        <span class="chip chip-grad" data-i18n="ist_e24">Spânzurătoarea</span>
+        <span class="chip chip-grad" data-i18n="ist_e25">Descompunerea numerelor</span>
+        <span class="chip" data-i18n="ist_e_more">…și multe altele</span>
       </div>
     </div>
   </section>
@@ -962,7 +1011,7 @@
         </details>
         <details>
           <summary data-i18n="ist_q2">Pentru ce vârstă e potrivită aplicația?</summary>
-          <p data-i18n="ist_a2">Aproximativ 4–11 ani. Primele capitole sunt potrivite pentru preșcolari care recunosc imagini, iar capitolele de la final (fracții, ordinea operațiilor, numere romane) acoperă clasele primare.</p>
+          <p data-i18n="ist_a2">Aproximativ 4–11 ani. Primele teme sunt potrivite pentru preșcolari care recunosc imagini, iar temele de la final (fracții, ordinea operațiilor, numere romane) acoperă clasele primare.</p>
         </details>
         <details>
           <summary data-i18n="ist_q3">Are nevoie de internet?</summary>
@@ -975,11 +1024,15 @@
         </details>
         <details>
           <summary data-i18n="ist_q5">Ce limbi sunt disponibile?</summary>
-          <p data-i18n="ist_a5">Patru cursuri, le schimbi oricând din Setări: română → engleză, engleză → română, doar română și doar engleză. Instrucțiunile apar în prima limbă, răspunsurile și pronunția în a doua.</p>
+          <p data-i18n="ist_a5">Aplicația e în română, engleză și spaniolă. Alegi limba aplicației și limba pe care o înveți, iar orice combinație merge, de exemplu engleza de la română sau spaniola de la engleză. Le poți schimba oricând din Setări.</p>
         </details>
         <details>
           <summary data-i18n="ist_q7">Se mai adaugă lecții?</summary>
-          <p data-i18n="ist_a7">Da. Adăugăm periodic capitole și lecții noi, atât la matematică, cât și la limba aleasă, prin actualizările din App Store și Google Play. Sunt incluse în plata inițială.</p>
+          <p data-i18n="ist_a7">Da. Adăugăm periodic teme și lecții noi, atât la matematică, cât și la limbile din aplicație, prin actualizările din App Store și Google Play. Sunt incluse în plata inițială.</p>
+        </details>
+        <details>
+          <summary data-i18n="ist_q8">Merge și pe tabletă?</summary>
+          <p data-i18n="ist_a8">Da. Ecranul aplicației e adaptat pentru tablete, pe iPad și pe tabletele Android.</p>
         </details>
         <details>
           <summary data-i18n="ist_q6">Cum funcționează matematica adaptivă?</summary>
@@ -994,8 +1047,7 @@
     <div class="wrap ist-cta">
       <div class="reveal">
         <h2 data-i18n-html="ist_cta_title_html">Descarcă <span class="grad">Istețel</span></h2>
-        <p data-i18n="ist_cta_sub">Pe iPhone, iPad și Android. O singură plată, fără cont, fără reclame — doar lecții.
-        </p>
+        <p data-i18n="ist_cta_sub">Pe iPhone, iPad și Android, cu ecran adaptat pe tablete. O singură plată, fără cont, fără reclame — doar lecții.</p>
         <div class="ist-actions">
           <a class="store-badge" href="https://apps.apple.com/ro/app/iste%C8%9Bel-english-math/id6785068602"
             target="_blank" rel="noopener" data-i18n-aria="ist_store_apple_aria" aria-label="Descarcă din App Store (se deschide într-o filă nouă)">

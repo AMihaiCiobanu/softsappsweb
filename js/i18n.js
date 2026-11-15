@@ -9,8 +9,8 @@
       // document metadata (title + meta description)
       meta_title: "Aplicații native și site-uri web | SoftApps",
       meta_desc: "SoftApps SRL — studio de software din România. Construim aplicații mobile native pentru iOS și Android și site-uri web moderne.",
-      ist_meta_title: "Istețel — engleză și matematică pentru copii | SoftApps",
-      ist_meta_desc: "Istețel: engleză și matematică pentru copii, în 284 de lecții scurte și 59 de tipuri de exerciții. Merge offline, fără conturi și fără reclame.",
+      ist_meta_title: "Istețel: Limbi străine și Mate — engleză, spaniolă | SoftApps",
+      ist_meta_desc: "Istețel: engleză, spaniolă și matematică pentru copii, în română, engleză sau spaniolă. Peste 60 de tipuri de exerciții. Merge offline, fără conturi și fără reclame.",
 
       // 404
       nf_meta_title: "Pagina nu există — SoftApps",
@@ -100,26 +100,25 @@
       // istetel page
       ist_back: "SoftApps",
       ist_badge: "Disponibilă în App Store și Google Play",
-      ist_title_html: "Istețel — <span class='grad'>engleză și matematică pentru copii</span>",
-      ist_sub: "Engleză și matematică prin lecții scurte, ca un joc. Complet offline, fără conturi, fără reclame, fără urmărire.",
+      ist_title_html: "Istețel — <span class='grad'>limbi străine și matematică pentru copii</span>",
+      ist_sub: "Engleză, spaniolă, matematică. Lecții scurte, ca un joc. Complet offline, fără conturi, fără reclame, fără urmărire.",
 
-      ist_courses_label: "Alegi cursul din aplicație, oricând:",
-      ist_c1: "Română → engleză",
-      ist_c2: "Engleză → română",
-      ist_c3: "Doar română",
-      ist_c4: "Doar engleză",
+      ist_courses_label: "Aplicația e în română, engleză și spaniolă. Orice combinație merge, oricând:",
+      ist_c1: "Engleză de la română",
+      ist_c2: "Spaniolă de la engleză",
+      ist_c3: "Română de la spaniolă",
+      ist_c4: "Orice altă combinație",
 
-      ist_s1: "materii",
-      ist_s2: "capitole",
-      ist_s3: "lecții",
+      ist_s1: "limbi în aplicație",
+      ist_s2: "teme de limbi",
+      ist_s3: "teme de matematică",
       ist_s4: "tipuri de exerciții",
-      ist_s5: "cuvinte cu pronunție",
 
       ist_shots_eyebrow: "Cum arată",
       ist_shots_title_html: "Lecții care <span class='grad'>par joacă</span>",
       ist_shots_sub: "Aceleași lecții, cu temă luminoasă sau întunecată — copilul alege.",
-      ist_shot1: "Capitole de engleză, cu progresul săptămânii",
-      ist_shot2: "Întâi învață cuvintele, bilingv",
+      ist_shot1: "Teme de limbi, cu progresul săptămânii",
+      ist_shot2: "Întâi învață cuvintele, în două limbi",
       ist_shot3: "Apoi le exersează, cu pronunție",
       ist_shot4: "Construiește cuvântul din litere",
       ist_shot5: "Potrivește cuvintele cu imaginile",
@@ -134,8 +133,8 @@
       ist_f1_desc: "Toate lecțiile sunt în aplicație. Merge în mașină, în avion, la bunici — fără internet.",
       ist_f2_title: "Sigur pentru copii",
       ist_f2_desc: "Fără conturi, fără reclame, fără cumpărături în aplicație, fără colectare de date. Deloc.",
-      ist_f3_title: "Patru cursuri, le schimbi oricând",
-      ist_f3_desc: "Română → engleză, engleză → română, doar română sau doar engleză. Instrucțiunile în limba copilului, răspunsurile și pronunția în limba învățată.",
+      ist_f3_title: "Trei limbi, orice combinație",
+      ist_f3_desc: "Aplicația e în română, engleză sau spaniolă, iar limba învățată o alegi separat: de exemplu engleza de la română sau spaniola de la engleză. Poți schimba oricând.",
       ist_f4_title: "Atinge și ascultă",
       ist_f4_desc: "Fiecare cuvânt se aude. Poți alege chiar și vocea, din cele instalate pe telefon sau tabletă.",
       ist_f5_title: "Matematică adaptivă",
@@ -148,17 +147,17 @@
       ist_f8_desc: "Urmează setarea telefonului sau o alegi tu — utilă seara, înainte de culcare.",
 
       ist_subj_eyebrow: "Ce învață",
-      ist_subj_title_html: "Două materii, <span class='grad'>71 de capitole</span>",
+      ist_subj_title_html: "Limbi și matematică, <span class='grad'>de la primele cuvinte la fracții</span>",
       ist_subj_sub: "Conținutul crește odată cu copilul: de la primele cuvinte și numărat, până la ordinea operațiilor.",
-      ist_subj_en_title: "Engleză",
-      ist_subj_en_meta: "33 de capitole · 77 de lecții · peste 570 de cuvinte",
-      ist_subj_en_lead: "Fiecare capitol începe cu cartonașe bilingve, apoi trece la exerciții: ascultare, ortografie, traducere, propoziții.",
+      ist_subj_en_title: "Limbi străine",
+      ist_subj_en_meta: "35 de teme · engleză și spaniolă",
+      ist_subj_en_lead: "Fiecare temă începe cu cartonașe în două limbi, apoi trece la exerciții: ascultare, ortografie, traducere, propoziții.",
       ist_subj_ma_title: "Matematică",
-      ist_subj_ma_meta: "38 de capitole · 207 lecții · 5 categorii",
+      ist_subj_ma_meta: "39 de teme",
       ist_subj_ma_lead: "Capitolele sunt grupate în Bazele, Operații, Geometrie, Măsurători și Provocări — se deblochează în ritmul copilului.",
 
       ist_upd_title: "Lecții noi, periodic",
-      ist_upd_desc: "Adăugăm periodic capitole și lecții noi la matematică și la limba aleasă, prin actualizări. Sunt incluse în plata inițială, nu se cumpără separat.",
+      ist_upd_desc: "Adăugăm periodic teme și lecții noi la matematică și la limbile din aplicație, prin actualizări. Sunt incluse în plata inițială, nu se cumpără separat.",
 
       ist_t_alphabet: "Alfabet",
       ist_t_animals: "Animale",
@@ -219,8 +218,7 @@
       ist_t_orderops: "Ordinea operațiilor",
 
       ist_ex_eyebrow: "Varietate",
-      ist_ex_title_html:
-        "59 de tipuri de exerciții, <span class='grad'>nu același test repetat</span>",
+      ist_ex_title_html: "Peste 60 de tipuri de exerciții, <span class='grad'>nu același test repetat</span>",
       ist_ex_sub: "Fiecare lecție amestecă mai multe tipuri, ca să nu devină rutină.",
       ist_e1: "Imagine → cuvânt",
       ist_e2: "Ascultă și alege",
@@ -245,28 +243,34 @@
       ist_e21: "Calculează restul",
       ist_e22: "Fracții vizuale",
       ist_e23: "Modele și șiruri",
-      ist_e_more: "…și încă 36",
+      ist_e_more: "…și multe altele",
 
       ist_faq_eyebrow: "Pentru părinți",
       ist_faq_title_html: "Întrebări <span class='grad'>frecvente</span>",
       ist_q1: "Cum se plătește?",
       ist_a1: "O singură plată, la descărcare. Fără abonament, fără reclame și fără cumpărături în aplicație — tot conținutul e inclus. Prețul în moneda ta apare în App Store și Google Play.",
       ist_q2: "Pentru ce vârstă e potrivită aplicația?",
-      ist_a2: "Aproximativ 4–11 ani. Primele capitole sunt potrivite pentru preșcolari care recunosc imagini, iar capitolele de la final (fracții, ordinea operațiilor, numere romane) acoperă clasele primare.",
+      ist_a2: "Aproximativ 4–11 ani. Primele teme sunt potrivite pentru preșcolari care recunosc imagini, iar temele de la final (fracții, ordinea operațiilor, numere romane) acoperă clasele primare.",
       ist_q3: "Are nevoie de internet?",
       ist_a3: "Nu. Lecțiile, imaginile și sunetele sunt incluse în aplicație. După instalare merge complet offline.",
       ist_q4: "Ce date colectați?",
       ist_a4: "Niciuna. Nu există conturi, nu există server, nu există statistici de utilizare. Progresul rămâne pe telefon sau tabletă și dispare dacă dezinstalezi aplicația.",
       ist_q5: "Ce limbi sunt disponibile?",
-      ist_a5: "Patru cursuri, le schimbi oricând din Setări: română → engleză, engleză → română, doar română și doar engleză. Instrucțiunile apar în prima limbă, răspunsurile și pronunția în a doua.",
+      ist_a5: "Aplicația e în română, engleză și spaniolă. Alegi limba aplicației și limba pe care o înveți, iar orice combinație merge, de exemplu engleza de la română sau spaniola de la engleză. Le poți schimba oricând din Setări.",
       ist_q7: "Se mai adaugă lecții?",
-      ist_a7: "Da. Adăugăm periodic capitole și lecții noi, atât la matematică, cât și la limba aleasă, prin actualizările din App Store și Google Play. Sunt incluse în plata inițială.",
+      ist_a7: "Da. Adăugăm periodic teme și lecții noi, atât la matematică, cât și la limbile din aplicație, prin actualizările din App Store și Google Play. Sunt incluse în plata inițială.",
       ist_q6: "Cum funcționează matematica adaptivă?",
       ist_a6: "Aplicația urmărește separat cum se descurcă copilul la fiecare operație. Când răspunde corect, numerele cresc; la greșeli, scad. Antrenamentul mixt alege mai des operațiile la care are nevoie de exercițiu.",
 
       ist_cta_title_html: "Descarcă <span class='grad'>Istețel</span>",
-      ist_cta_sub: "Pe iPhone, iPad și Android. O singură plată, fără cont, fără reclame — doar lecții.",
+      ist_cta_sub: "Pe iPhone, iPad și Android, cu ecran adaptat pe tablete. O singură plată, fără cont, fără reclame — doar lecții.",
 
+      ist_hero_alt: "Istețel: engleză, spaniolă și mate pentru cei mici, în română, engleză și spaniolă",
+      ist_search_alt: "Ecranul principal și un exercițiu din Istețel",
+      ist_e24: "Spânzurătoarea",
+      ist_e25: "Descompunerea numerelor",
+      ist_q8: "Merge și pe tabletă?",
+      ist_a8: "Da. Ecranul aplicației e adaptat pentru tablete, pe iPad și pe tabletele Android.",
       ist_privacy: "Politica de confidențialitate",
       ist_home: "Înapoi la SoftApps",
       ist_shots_aria: "Capturi de ecran Istețel",
@@ -348,8 +352,8 @@
     en: {
       meta_title: "SoftApps — Native apps & web experiences",
       meta_desc: "SoftApps Ltd — software studio from Romania. We build native mobile apps for iOS and Android and modern websites.",
-      ist_meta_title: "Istețel — English & Math for kids | SoftApps",
-      ist_meta_desc: "Istețel — an offline educational app for kids. English and math through 284 short lessons and 59 exercise types, with new lessons added regularly. Four courses: Romanian → English, English → Romanian, Romanian only, English only. No accounts, no ads, no tracking.",
+      ist_meta_title: "Istețel: Languages & Math — English, Spanish | SoftApps",
+      ist_meta_desc: "Istețel: English, Spanish and math for kids, in Romanian, English or Spanish. 60+ exercise types. Works offline, no accounts, no ads.",
 
       nf_meta_title: "Page not found — SoftApps",
       nf_meta_desc: "The page you were looking for doesn't exist on softsapps.com.",
@@ -430,26 +434,25 @@
 
       ist_back: "SoftApps",
       ist_badge: "Live · App Store & Google Play",
-      ist_title_html: "Istețel — <span class='grad'>learning for kids</span>",
-      ist_sub: "English and Math through short, game-like lessons. Fully offline, no accounts, no ads, no tracking.",
+      ist_title_html: "Istețel — <span class='grad'>languages & math for kids</span>",
+      ist_sub: "English, Spanish, math. Short, game-like lessons. Fully offline, no accounts, no ads, no tracking.",
 
-      ist_courses_label: "Pick the course inside the app, any time:",
-      ist_c1: "Romanian → English",
-      ist_c2: "English → Romanian",
-      ist_c3: "Romanian only",
-      ist_c4: "English only",
+      ist_courses_label: "The app comes in Romanian, English and Spanish. Any combination works, any time:",
+      ist_c1: "English from Romanian",
+      ist_c2: "Spanish from English",
+      ist_c3: "Romanian from Spanish",
+      ist_c4: "Any other pair",
 
-      ist_s1: "subjects",
-      ist_s2: "topics",
-      ist_s3: "lessons",
+      ist_s1: "app languages",
+      ist_s2: "language topics",
+      ist_s3: "math topics",
       ist_s4: "exercise types",
-      ist_s5: "words with audio",
 
       ist_shots_eyebrow: "A look inside",
       ist_shots_title_html: "Lessons that <span class='grad'>play like games</span>",
       ist_shots_sub: "The same lessons in light or dark theme — the child picks.",
-      ist_shot1: "English topics, with the week's progress",
-      ist_shot2: "Learn the words first, bilingual",
+      ist_shot1: "Language topics, with the week's progress",
+      ist_shot2: "Learn the words first, in two languages",
       ist_shot3: "Then practise them, with pronunciation",
       ist_shot4: "Build the word from its letters",
       ist_shot5: "Match the words to the pictures",
@@ -464,8 +467,8 @@
       ist_f1_desc: "Every lesson ships inside the app. Works in the car, on a plane, at grandma's — no internet.",
       ist_f2_title: "Kid-safe",
       ist_f2_desc: "No accounts, no ads, no in-app purchases, no data collection. None at all.",
-      ist_f3_title: "Four courses, switch any time",
-      ist_f3_desc: "Romanian → English, English → Romanian, Romanian only or English only. Instructions in the child's language, answers and pronunciation in the one they're learning.",
+      ist_f3_title: "Three languages, any combination",
+      ist_f3_desc: "The app is in Romanian, English or Spanish, and you pick the language to learn separately: for example English from Romanian, or Spanish from English. Switch any time.",
       ist_f4_title: "Pronunciation on tap",
       ist_f4_desc: "Every word is spoken aloud. You can even pick the voice from the ones installed on the phone.",
       ist_f5_title: "Adaptive math",
@@ -478,17 +481,17 @@
       ist_f8_desc: "Follows the system or stays fixed — handy in the evening, before bed.",
 
       ist_subj_eyebrow: "What it teaches",
-      ist_subj_title_html: "Two subjects, <span class='grad'>71 topics</span>",
+      ist_subj_title_html: "Languages and math, <span class='grad'>from first words to fractions</span>",
       ist_subj_sub: "The content grows with the child: from first words and counting all the way to order of operations.",
-      ist_subj_en_title: "English",
-      ist_subj_en_meta: "33 topics · 77 lessons · 570+ words",
-      ist_subj_en_lead: "Every topic opens with bilingual flashcards, then moves into exercises: listening, spelling, translation, sentences.",
+      ist_subj_en_title: "Languages",
+      ist_subj_en_meta: "35 topics · English and Spanish",
+      ist_subj_en_lead: "Every topic opens with two-language flashcards, then moves into exercises: listening, spelling, translation, sentences.",
       ist_subj_ma_title: "Math",
-      ist_subj_ma_meta: "38 topics · 207 lessons · 5 categories",
+      ist_subj_ma_meta: "39 topics",
       ist_subj_ma_lead: "Topics are grouped into Basics, Operations, Geometry, Measures and Challenges — opened at the child's own pace.",
 
       ist_upd_title: "New lessons, all the time",
-      ist_upd_desc: "We keep adding topics and lessons to both math and the language you picked, through regular updates. They're part of the original payment — never sold separately.",
+      ist_upd_desc: "We keep adding topics and lessons to both math and the languages in the app, through regular updates. They're part of the original payment — never sold separately.",
 
       ist_t_alphabet: "Alphabet",
       ist_t_animals: "Animals",
@@ -549,8 +552,7 @@
       ist_t_orderops: "Order of operations",
 
       ist_ex_eyebrow: "Variety",
-      ist_ex_title_html:
-        "59 exercise types, <span class='grad'>not one quiz on repeat</span>",
+      ist_ex_title_html: "60+ exercise types, <span class='grad'>not one quiz on repeat</span>",
       ist_ex_sub: "Every lesson mixes several types, so it never turns into a routine.",
       ist_e1: "Picture → word",
       ist_e2: "Listen and choose",
@@ -575,7 +577,7 @@
       ist_e21: "Work out the change",
       ist_e22: "Visual fractions",
       ist_e23: "Patterns & sequences",
-      ist_e_more: "…and 36 more",
+      ist_e_more: "…and many more",
 
       ist_faq_eyebrow: "For parents",
       ist_faq_title_html: "Frequently <span class='grad'>asked</span>",
@@ -588,15 +590,21 @@
       ist_q4: "What data do you collect?",
       ist_a4: "None. There are no accounts, no server, no analytics. Progress stays on the phone and goes away if you uninstall the app.",
       ist_q5: "Which languages are available?",
-      ist_a5: "Four courses, switchable any time in Settings: Romanian → English, English → Romanian, Romanian only and English only. Instructions come in the first language, answers and pronunciation in the second.",
+      ist_a5: "The app comes in Romanian, English and Spanish. You pick the app language and the language you learn, and any combination works, for example English from Romanian or Spanish from English. Change them any time in Settings.",
       ist_q7: "Do you keep adding lessons?",
-      ist_a7: "Yes. We keep adding topics and lessons to both math and the language you picked, through App Store and Google Play updates. They're included in the original payment.",
+      ist_a7: "Yes. We keep adding topics and lessons to both math and the languages in the app, through App Store and Google Play updates. They're included in the original payment.",
       ist_q6: "How does adaptive math work?",
       ist_a6: "The app tracks how each operation is going, separately. Correct answers push the numbers up; mistakes bring them back down. Mixed practice picks the operations that need work more often.",
 
       ist_cta_title_html: "Download <span class='grad'>Istețel</span>",
-      ist_cta_sub: "On iPhone, iPad and Android. One payment, no account, no ads — just lessons.",
+      ist_cta_sub: "On iPhone, iPad and Android, with a screen made for tablets. One payment, no account, no ads — just lessons.",
 
+      ist_hero_alt: "Istețel: English and math for little ones, in Romanian, English and Spanish",
+      ist_search_alt: "Istețel home screen and an exercise",
+      ist_e24: "Hangman",
+      ist_e25: "Number decomposition",
+      ist_q8: "Does it work on tablets?",
+      ist_a8: "Yes. The app screen is adapted for tablets, on iPad and Android tablets.",
       ist_privacy: "Privacy policy",
       ist_home: "Back to SoftApps",
       ist_shots_aria: "Istețel screenshots",
@@ -674,20 +682,226 @@
       tc_updated: "Last updated: November 2026",
       ist_terms: "Terms & Conditions",
     },
+
+    es: {
+      ist_meta_title: "Istețel: Idiomas y Mates — inglés, español | SoftApps",
+      ist_meta_desc: "Istețel: inglés, español y matemáticas para niños, en rumano, inglés o español. Más de 60 tipos de ejercicios. Funciona sin conexión, sin cuentas y sin anuncios.",
+      ist_back: "SoftApps",
+      ist_badge: "Disponible en App Store y Google Play",
+      ist_title_html: "Istețel — <span class='grad'>idiomas y matemáticas para niños</span>",
+      ist_sub: "Inglés, español, matemáticas. Lecciones cortas, como un juego. Totalmente sin conexión, sin cuentas, sin anuncios, sin rastreo.",
+      ist_courses_label: "La app está en rumano, inglés y español. Cualquier combinación funciona, cuando quieras:",
+      ist_c1: "Inglés desde el rumano",
+      ist_c2: "Español desde el inglés",
+      ist_c3: "Rumano desde el español",
+      ist_c4: "Cualquier otra combinación",
+      ist_s1: "idiomas en la app",
+      ist_s2: "temas de idiomas",
+      ist_s3: "temas de matemáticas",
+      ist_s4: "tipos de ejercicios",
+      ist_shots_eyebrow: "Así se ve",
+      ist_shots_title_html: "Lecciones que <span class='grad'>parecen juegos</span>",
+      ist_shots_sub: "Las mismas lecciones, con tema claro u oscuro: el niño elige.",
+      ist_shot1: "Temas de idiomas, con el progreso de la semana",
+      ist_shot2: "Primero aprende las palabras, en dos idiomas",
+      ist_shot3: "Luego las practica, con pronunciación",
+      ist_shot4: "Forma la palabra con las letras",
+      ist_shot5: "Une las palabras con las imágenes",
+      ist_shot6: "¿Qué letra falta?",
+      ist_shot7: "Matemáticas visuales, con teclado propio",
+      ist_shot8: "Desde contar hasta el orden de las operaciones",
+      ist_feats_eyebrow: "Por qué Istețel",
+      ist_feats_title_html: "Los niños aprenden, <span class='grad'>los padres están tranquilos</span>",
+      ist_f1_title: "Totalmente sin conexión",
+      ist_f1_desc: "Todas las lecciones están dentro de la app. Funciona en el coche, en el avión, en casa de los abuelos: sin internet.",
+      ist_f2_title: "Seguro para niños",
+      ist_f2_desc: "Sin cuentas, sin anuncios, sin compras dentro de la app, sin recogida de datos. Ninguna.",
+      ist_f3_title: "Tres idiomas, cualquier combinación",
+      ist_f3_desc: "La app está en rumano, inglés o español, y el idioma que aprendes lo eliges aparte: por ejemplo, inglés desde el rumano o español desde el inglés. Puedes cambiarlo cuando quieras.",
+      ist_f4_title: "Toca y escucha",
+      ist_f4_desc: "Cada palabra se oye. Incluso puedes elegir la voz entre las instaladas en el móvil o la tableta.",
+      ist_f5_title: "Matemáticas adaptativas",
+      ist_f5_desc: "Los números suben cuando el niño acierta y bajan cuando falla, por separado en suma, resta, multiplicación y división.",
+      ist_f6_title: "Práctica sin límite",
+      ist_f6_desc: "Ejercicios generados sin parar, sobre todo de las operaciones que más cuestan.",
+      ist_f7_title: "Estrellas y días seguidos",
+      ist_f7_desc: "Estrellas por cada lección y una racha que crece si el niño vuelve cada día. Sin presión, solo motivación.",
+      ist_f8_title: "Tema claro u oscuro",
+      ist_f8_desc: "Sigue el ajuste del móvil o lo eliges tú: útil por la noche, antes de dormir.",
+      ist_subj_eyebrow: "Qué aprende",
+      ist_subj_title_html: "Idiomas y matemáticas, <span class='grad'>de las primeras palabras a las fracciones</span>",
+      ist_subj_sub: "El contenido crece con el niño: de las primeras palabras y contar hasta el orden de las operaciones.",
+      ist_subj_en_title: "Idiomas",
+      ist_subj_en_meta: "35 temas · inglés y español",
+      ist_subj_en_lead: "Cada tema empieza con tarjetas en dos idiomas y sigue con ejercicios: escucha, ortografía, traducción, frases.",
+      ist_subj_ma_title: "Matemáticas",
+      ist_subj_ma_meta: "39 temas",
+      ist_subj_ma_lead: "Los temas se agrupan en Bases, Operaciones, Geometría, Medidas y Retos, y se desbloquean al ritmo del niño.",
+      ist_upd_title: "Lecciones nuevas, cada cierto tiempo",
+      ist_upd_desc: "Añadimos temas y lecciones nuevos de matemáticas y de los idiomas de la app mediante actualizaciones. Están incluidos en el pago inicial, no se compran aparte.",
+      ist_t_alphabet: "Alfabeto",
+      ist_t_animals: "Animales",
+      ist_t_colors: "Colores",
+      ist_t_numbers: "Números",
+      ist_t_family: "Familia",
+      ist_t_body: "El cuerpo",
+      ist_t_food: "Comida",
+      ist_t_clothes: "Ropa",
+      ist_t_house: "La casa",
+      ist_t_school: "Escuela",
+      ist_t_jobs: "Profesiones",
+      ist_t_vehicles: "Vehículos",
+      ist_t_sports: "Deportes",
+      ist_t_toys: "Juguetes",
+      ist_t_music: "Música",
+      ist_t_nature: "Naturaleza",
+      ist_t_weather: "El tiempo",
+      ist_t_seasons: "Estaciones",
+      ist_t_days: "Días y meses",
+      ist_t_feelings: "Emociones",
+      ist_t_greetings: "Saludos",
+      ist_t_verbs: "Verbos",
+      ist_t_adjectives: "Adjetivos",
+      ist_t_opposites: "Opuestos",
+      ist_t_space: "Espacio",
+      ist_t_world: "Países y banderas · 6 continentes",
+      ist_g_basics: "Bases",
+      ist_g_ops: "Operaciones",
+      ist_g_geo: "Geometría",
+      ist_g_measure: "Medidas",
+      ist_g_challenges: "Retos",
+      ist_t_counting: "Contar",
+      ist_t_compare: "Comparar",
+      ist_t_numwords: "Números en letras",
+      ist_t_parity: "Pares e impares",
+      ist_t_rounding: "Redondeo",
+      ist_t_place: "Decenas y unidades",
+      ist_t_add: "Suma",
+      ist_t_sub: "Resta",
+      ist_t_mul: "Multiplicación",
+      ist_t_tables: "Tablas de multiplicar",
+      ist_t_div: "División",
+      ist_t_remainder: "División con resto",
+      ist_t_shapes: "Formas",
+      ist_t_solids: "Cuerpos geométricos",
+      ist_t_symmetry: "Simetría",
+      ist_t_angles: "Ángulos",
+      ist_t_perimeter: "Perímetro",
+      ist_t_area: "Área",
+      ist_t_money: "Dinero",
+      ist_t_clock: "El reloj",
+      ist_t_time: "Tiempo",
+      ist_t_problems: "Problemas",
+      ist_t_fractions: "Fracciones",
+      ist_t_roman: "Números romanos",
+      ist_t_orderops: "Orden de las operaciones",
+      ist_ex_eyebrow: "Variedad",
+      ist_ex_title_html: "Más de 60 tipos de ejercicios, <span class='grad'>no el mismo test repetido</span>",
+      ist_ex_sub: "Cada lección mezcla varios tipos, para que no se vuelva rutina.",
+      ist_e1: "Imagen → palabra",
+      ist_e2: "Escucha y elige",
+      ist_e3: "Une las parejas",
+      ist_e4: "Juego de memoria",
+      ist_e5: "Letra que falta",
+      ist_e6: "Anagramas",
+      ist_e7: "Escribe la palabra",
+      ist_e8: "Sopa de letras",
+      ist_e9: "El intruso",
+      ist_e10: "Forma la frase",
+      ist_e11: "Rellena el hueco",
+      ist_e12: "Traducción",
+      ist_e13: "Verdadero o falso",
+      ist_e14: "Clasifica por categorías",
+      ist_e15: "Ordena",
+      ist_e16: "Contar con imágenes",
+      ist_e17: "Término que falta",
+      ist_e18: "Problemas con texto",
+      ist_e19: "Red de números",
+      ist_e20: "Lee el reloj",
+      ist_e21: "Calcula el resto",
+      ist_e22: "Fracciones visuales",
+      ist_e23: "Patrones y series",
+      ist_e_more: "…y muchos más",
+      ist_faq_eyebrow: "Para padres",
+      ist_faq_title_html: "Preguntas <span class='grad'>frecuentes</span>",
+      ist_q1: "¿Cómo se paga?",
+      ist_a1: "Un solo pago, al descargar. Sin suscripción, sin anuncios y sin compras dentro de la app: todo el contenido está incluido. El precio en tu moneda aparece en App Store y Google Play.",
+      ist_q2: "¿Para qué edad es la app?",
+      ist_a2: "Aproximadamente de 4 a 11 años. Los primeros temas sirven para preescolares que reconocen imágenes, y los del final (fracciones, orden de las operaciones, números romanos) cubren la primaria.",
+      ist_q3: "¿Necesita internet?",
+      ist_a3: "No. Las lecciones, las imágenes y los sonidos están dentro de la app. Una vez instalada, funciona totalmente sin conexión.",
+      ist_q4: "¿Qué datos recogéis?",
+      ist_a4: "Ninguno. No hay cuentas, no hay servidor, no hay estadísticas de uso. El progreso se queda en el móvil o la tableta y desaparece si desinstalas la app.",
+      ist_q5: "¿Qué idiomas hay?",
+      ist_a5: "La app está en rumano, inglés y español. Eliges el idioma de la app y el idioma que aprendes, y cualquier combinación funciona, por ejemplo inglés desde el rumano o español desde el inglés. Los cambias cuando quieras en Ajustes.",
+      ist_q7: "¿Se añaden más lecciones?",
+      ist_a7: "Sí. Añadimos temas y lecciones nuevos cada cierto tiempo, tanto de matemáticas como de los idiomas de la app, mediante las actualizaciones de App Store y Google Play. Están incluidos en el pago inicial.",
+      ist_q6: "¿Cómo funcionan las matemáticas adaptativas?",
+      ist_a6: "La app sigue por separado cómo le va al niño en cada operación. Cuando acierta, los números suben; cuando falla, bajan. El entrenamiento mixto elige más a menudo las operaciones que necesita practicar.",
+      ist_cta_title_html: "Descarga <span class='grad'>Istețel</span>",
+      ist_cta_sub: "En iPhone, iPad y Android, con pantalla adaptada a tabletas. Un solo pago, sin cuenta, sin anuncios: solo lecciones.",
+      ist_hero_alt: "Istețel: inglés y mates para los más peques, en rumano, inglés y español",
+      ist_search_alt: "Pantalla principal y un ejercicio de Istețel",
+      ist_e24: "El ahorcado",
+      ist_e25: "Descomposición de números",
+      ist_q8: "¿Funciona en tabletas?",
+      ist_a8: "Sí. La pantalla de la app está adaptada a tabletas, en iPad y en tabletas Android.",
+      ist_privacy: "Política de privacidad",
+      ist_home: "Volver a SoftApps",
+      ist_shots_aria: "Capturas de pantalla de Istețel",
+      ist_store_apple_small: "Descárgala en",
+      ist_store_google_small: "Disponible en",
+      ist_store_apple_aria: "Descargar en App Store (se abre en una pestaña nueva)",
+      ist_store_google_aria: "Descargar en Google Play (se abre en una pestaña nueva)",
+      ist_terms: "Términos y condiciones",
+      lang_aria: "Idioma",
+      footer_tagline: "Apps nativas y sitios web.",
+      footer_rights: "Todos los derechos reservados.",
+    },
   };
 
   const STORAGE_KEY = "softapps_lang";
 
+  // Languages offered by the switch on the current page (RO/EN everywhere,
+  // ES only where a button exists, i.e. the Istețel presentation page).
+  function offered() {
+    const l = Array.from(document.querySelectorAll("[data-lang]")).map((b) => b.getAttribute("data-lang"));
+    return l.length ? l : ["ro", "en"];
+  }
+
   function getLang() {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved === "ro" || saved === "en") return saved;
+    const ok = offered();
+    let saved = null;
+    try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+    if (saved && ok.includes(saved)) return saved;
     const nav = (navigator.language || "ro").toLowerCase();
-    return nav.startsWith("ro") ? "ro" : "en";
+    if (nav.startsWith("ro")) return "ro";
+    if (nav.startsWith("es") && ok.includes("es")) return "es";
+    return "en";
+  }
+
+  // Swap <picture data-i18n-pic="hero"> sources per language
+  // (files: /assets/istetel/<name>-<lang>-<w>.<ext>).
+  function swapPictures(lang) {
+    document.querySelectorAll("picture[data-i18n-pic]").forEach((pic) => {
+      const name = pic.getAttribute("data-i18n-pic");
+      const widths = pic.getAttribute("data-widths").split(",");
+      pic.querySelectorAll("source").forEach((src) => {
+        const ext = src.getAttribute("data-ext");
+        const next = widths.map((w) => "/assets/istetel/" + name + "-" + lang + "-" + w + "." + ext + " " + w + "w").join(", ");
+        if (src.getAttribute("srcset") !== next) src.setAttribute("srcset", next);
+      });
+      const img = pic.querySelector("img");
+      const url = "/assets/istetel/" + name + "-" + lang + "-" + widths[widths.length - 1] + ".webp";
+      if (img.getAttribute("src") !== url) img.setAttribute("src", url);
+    });
   }
 
   function apply(lang) {
-    const t = DICT[lang] || DICT.ro;
+    // Spanish exists only for the Istețel page; other keys fall back to English.
+    const t = lang === "es" ? Object.assign({}, DICT.en, DICT.es) : DICT[lang] || DICT.ro;
     document.documentElement.lang = lang;
+    swapPictures(lang);
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
@@ -696,6 +910,10 @@
     document.querySelectorAll("[data-i18n-html]").forEach((el) => {
       const key = el.getAttribute("data-i18n-html");
       if (t[key] != null) el.innerHTML = t[key];
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-alt");
+      if (t[key] != null) el.setAttribute("alt", t[key]);
     });
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
       const key = el.getAttribute("data-i18n-aria");
@@ -716,8 +934,8 @@
   }
 
   function setLang(lang) {
-    if (lang !== "ro" && lang !== "en") return;
-    localStorage.setItem(STORAGE_KEY, lang);
+    if (!offered().includes(lang) || !DICT[lang]) return;
+    try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
     apply(lang);
   }
 
