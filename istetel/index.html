@@ -157,6 +157,31 @@
     ]
   }
   </script>
+  <script>
+    /* Pick the page language before the images start loading, so the hero
+       never fetches the Romanian image first and swaps it afterwards. */
+    (function () {
+      var ok = ["ro", "en", "es"];
+      window.istPickLang = function () {
+        var s = null;
+        try { s = localStorage.getItem("softapps_lang"); } catch (e) {}
+        if (ok.indexOf(s) > -1) return s;
+        var n = (navigator.language || "ro").toLowerCase();
+        return n.indexOf("ro") === 0 ? "ro" : n.indexOf("es") === 0 ? "es" : "en";
+      };
+      window.istSwapPics = function (lang) {
+        document.querySelectorAll("picture[data-i18n-pic]").forEach(function (pic) {
+          var name = pic.getAttribute("data-i18n-pic"), w = pic.getAttribute("data-widths").split(",");
+          pic.querySelectorAll("source").forEach(function (src) {
+            var next = w.map(function (x) { return "/assets/istetel/" + name + "-" + lang + "-" + x + "." + src.getAttribute("data-ext") + " " + x + "w"; }).join(", ");
+            if (src.getAttribute("srcset") !== next) src.setAttribute("srcset", next);
+          });
+          var img = pic.querySelector("img"), url = "/assets/istetel/" + name + "-" + lang + "-" + w[w.length - 1] + ".webp";
+          if (img.getAttribute("src") !== url) img.setAttribute("src", url);
+        });
+      };
+    })();
+  </script>
   <style>
     .ist-hero {
       min-height: 88svh;
@@ -732,13 +757,12 @@
 
       <div class="ist-banner">
         <picture data-i18n-pic="hero" data-widths="800,1600">
-          <source type="image/avif" data-ext="avif" sizes="(max-width: 1100px) 94vw, 1040px"
-            srcset="/assets/istetel/hero-ro-800.avif 800w, /assets/istetel/hero-ro-1600.avif 1600w">
-          <source type="image/webp" data-ext="webp" sizes="(max-width: 1100px) 94vw, 1040px"
-            srcset="/assets/istetel/hero-ro-800.webp 800w, /assets/istetel/hero-ro-1600.webp 1600w">
-          <img src="/assets/istetel/hero-ro-1600.webp" width="1600" height="686" fetchpriority="high"
+          <source type="image/avif" data-ext="avif" sizes="(max-width: 1100px) 94vw, 1040px">
+          <source type="image/webp" data-ext="webp" sizes="(max-width: 1100px) 94vw, 1040px">
+          <img width="1600" height="686" fetchpriority="high"
             data-i18n-alt="ist_hero_alt" alt="Istețel: engleză, spaniolă și mate pentru cei mici, în română, engleză și spaniolă">
         </picture>
+        <script>istSwapPics(istPickLang())</script>
       </div>
     </div>
   </section>
@@ -753,14 +777,13 @@
       </div>
       <div class="shots-lead reveal">
         <picture data-i18n-pic="search" data-widths="600,1200">
-          <source type="image/avif" data-ext="avif" sizes="(max-width: 800px) 94vw, 760px"
-            srcset="/assets/istetel/search-ro-600.avif 600w, /assets/istetel/search-ro-1200.avif 1200w">
-          <source type="image/webp" data-ext="webp" sizes="(max-width: 800px) 94vw, 760px"
-            srcset="/assets/istetel/search-ro-600.webp 600w, /assets/istetel/search-ro-1200.webp 1200w">
-          <img src="/assets/istetel/search-ro-1200.webp" width="1200" height="800" loading="lazy"
+          <source type="image/avif" data-ext="avif" sizes="(max-width: 800px) 94vw, 760px">
+          <source type="image/webp" data-ext="webp" sizes="(max-width: 800px) 94vw, 760px">
+          <img width="1200" height="800" loading="lazy"
             style="display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--border)"
             data-i18n-alt="ist_search_alt" alt="Ecranul principal și un exercițiu din Istețel">
         </picture>
+        <script>istSwapPics(istPickLang())</script>
       </div>
       <div class="shots reveal" tabindex="0" role="region" data-i18n-aria="ist_shots_aria" aria-label="Capturi de ecran Istețel">
         <figure class="shot">

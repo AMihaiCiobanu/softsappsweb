@@ -880,28 +880,11 @@
     return "en";
   }
 
-  // Swap <picture data-i18n-pic="hero"> sources per language
-  // (files: /assets/istetel/<name>-<lang>-<w>.<ext>).
-  function swapPictures(lang) {
-    document.querySelectorAll("picture[data-i18n-pic]").forEach((pic) => {
-      const name = pic.getAttribute("data-i18n-pic");
-      const widths = pic.getAttribute("data-widths").split(",");
-      pic.querySelectorAll("source").forEach((src) => {
-        const ext = src.getAttribute("data-ext");
-        const next = widths.map((w) => "/assets/istetel/" + name + "-" + lang + "-" + w + "." + ext + " " + w + "w").join(", ");
-        if (src.getAttribute("srcset") !== next) src.setAttribute("srcset", next);
-      });
-      const img = pic.querySelector("img");
-      const url = "/assets/istetel/" + name + "-" + lang + "-" + widths[widths.length - 1] + ".webp";
-      if (img.getAttribute("src") !== url) img.setAttribute("src", url);
-    });
-  }
-
   function apply(lang) {
     // Spanish exists only for the Istețel page; other keys fall back to English.
     const t = lang === "es" ? Object.assign({}, DICT.en, DICT.es) : DICT[lang] || DICT.ro;
     document.documentElement.lang = lang;
-    swapPictures(lang);
+    if (window.istSwapPics) window.istSwapPics(lang);
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
