@@ -903,3 +903,13 @@ h3 {
     display: none;
   }
 }
+
+/* coming-soon card (no link yet) */
+.card-soon .card-cta {
+  color: #fcd34d;
+}
+.card-icon-light {
+  object-fit: contain;
+  background: #fff;
+  padding: 4px;
+}
