@@ -768,6 +768,20 @@ h3 {
   color: var(--text-faint);
   margin-top: 4px;
 }
+/* ANPC SAL pictogram: 250 x 50, as the order requires */
+.footer-sal {
+  position: relative;
+  z-index: 41; /* over the critter strip (40), so nothing covers it */
+  align-self: flex-end;
+  margin-top: 8px;
+}
+.footer-sal img {
+  display: block;
+  width: 250px;
+  height: 50px;
+  object-fit: contain;
+  background: #fff;
+}
 
 /* ---------- reveal animation (JS-driven + fallback) ---------- */
 .reveal {
@@ -819,6 +833,9 @@ h3 {
   }
   .footer-meta {
     text-align: left;
+  }
+  .footer-sal {
+    align-self: flex-start;
   }
   .card {
     min-height: 300px;
