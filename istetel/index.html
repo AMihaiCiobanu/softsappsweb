@@ -21,7 +21,7 @@
   <meta property="og:image" content="https://softsapps.com/assets/istetel/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Istețel: engleză, spaniolă și mate pentru cei mici">
+  <meta property="og:image:alt" content="Istețel: învață prin joacă. Ecranul principal și magazinul mascotei">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -52,10 +52,10 @@
       "https://play.google.com/store/apps/details?id=com.softappsSRL.istetel"
     ],
     "screenshot": [
-      "https://softsapps.com/assets/istetel/shot-home-en.jpg",
-      "https://softsapps.com/assets/istetel/shot-teach.jpg",
-      "https://softsapps.com/assets/istetel/shot-quiz.jpg",
-      "https://softsapps.com/assets/istetel/shot-math-web.jpg"
+      "https://softsapps.com/assets/istetel/shot-home.jpg",
+      "https://softsapps.com/assets/istetel/shot-story.jpg",
+      "https://softsapps.com/assets/istetel/shot-sudoku.jpg",
+      "https://softsapps.com/assets/istetel/shot-shop.jpg"
     ],
     "publisher": { "@id": "https://softsapps.com/#organization" },
     "author": { "@id": "https://softsapps.com/#organization" },
@@ -93,7 +93,7 @@
         "name": "Pentru ce vârstă e potrivită aplicația?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Aproximativ 4–10 ani. Primele teme sunt potrivite pentru preșcolari care recunosc imagini, iar temele de la final (fracții, ordinea operațiilor, numere romane) acoperă clasele primare."
+          "text": "Aproximativ 4–10 ani. La prima pornire alegi grupa de vârstă: 4–6, 6–8 sau 8–10 ani. Temele mai grele se mută la „Pentru mai târziu”, dar rămân deschise."
         }
       },
       {
@@ -742,11 +742,11 @@
           <div class="l" data-i18n="ist_s1">limbi în aplicație</div>
         </div>
         <div class="ist-stat">
-          <div class="n">35</div>
+          <div class="n">45</div>
           <div class="l" data-i18n="ist_s2">teme de limbi</div>
         </div>
         <div class="ist-stat">
-          <div class="n">39</div>
+          <div class="n">40</div>
           <div class="l" data-i18n="ist_s3">teme de matematică</div>
         </div>
         <div class="ist-stat">
@@ -760,7 +760,7 @@
           <source type="image/avif" data-ext="avif" sizes="(max-width: 1100px) 94vw, 1040px">
           <source type="image/webp" data-ext="webp" sizes="(max-width: 1100px) 94vw, 1040px">
           <img width="1600" height="686" fetchpriority="high"
-            data-i18n-alt="ist_hero_alt" alt="Istețel: engleză, spaniolă și mate pentru cei mici, în română, engleză și spaniolă">
+            data-i18n-alt="ist_hero_alt" alt="Istețel: învață prin joacă. Ecranul principal și magazinul mascotei">
         </picture>
         <script>istSwapPics(istPickLang())</script>
       </div>
@@ -773,7 +773,7 @@
       <div class="section-head reveal">
         <span class="eyebrow" data-i18n="ist_shots_eyebrow">Cum arată</span>
         <h2 data-i18n-html="ist_shots_title_html">Lecții care <span class="grad">par joacă</span></h2>
-        <p data-i18n="ist_shots_sub">Aceleași lecții, cu temă luminoasă sau întunecată — copilul alege.</p>
+        <p data-i18n="ist_shots_sub">Lecții, povești și jocuri, cu temă luminoasă sau întunecată.</p>
       </div>
       <div class="shots-lead reveal">
         <picture data-i18n-pic="search" data-widths="600,1200">
@@ -781,51 +781,38 @@
           <source type="image/webp" data-ext="webp" sizes="(max-width: 800px) 94vw, 760px">
           <img width="1200" height="800" loading="lazy"
             style="display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--border)"
-            data-i18n-alt="ist_search_alt" alt="Ecranul principal și un exercițiu din Istețel">
+            data-i18n-alt="ist_search_alt" alt="Istețel: ecranul principal și magazinul mascotei">
         </picture>
         <script>istSwapPics(istPickLang())</script>
       </div>
       <div class="shots reveal" tabindex="0" role="region" data-i18n-aria="ist_shots_aria" aria-label="Capturi de ecran Istețel">
         <figure class="shot">
-          <img src="/assets/istetel/shot-home-en.jpg" alt="Ecranul principal cu temele de limbi" loading="lazy"
-            width="480" height="1066">
-          <figcaption data-i18n="ist_shot1">Teme de limbi, cu progresul săptămânii</figcaption>
+          <img src="/assets/istetel/shot-home.jpg" alt="Ecranul principal cu mascota și temele" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot1">Teme, seria de zile și mascota copilului</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-teach.jpg" alt="Cartonașe cu vehicule în română și engleză" loading="lazy"
-            width="480" height="1066">
-          <figcaption data-i18n="ist_shot2">Întâi învață cuvintele, în două limbi</figcaption>
+          <img src="/assets/istetel/shot-story.jpg" alt="Poveste ilustrată, cu propoziția în engleză" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot2">Povești ilustrate, citite cu voce tare</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-quiz.jpg" alt="Exercițiu: alege cuvântul potrivit pentru imagine"
-            loading="lazy" width="480" height="1043">
-          <figcaption data-i18n="ist_shot3">Apoi le exersează, cu pronunție</figcaption>
+          <img src="/assets/istetel/shot-write.jpg" alt="Exercițiu: scrie litera cu degetul" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot3">Literele se scriu cu degetul</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-build-word.jpg" alt="Exercițiu: construiește cuvântul din litere"
-            loading="lazy" width="480" height="1066">
-          <figcaption data-i18n="ist_shot4">Construiește cuvântul din litere</figcaption>
+          <img src="/assets/istetel/shot-games.jpg" alt="Lista de jocuri" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot4">Jocuri, după o lecție terminată</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-match.jpg" alt="Exercițiu: potrivește cuvintele cu imaginile" loading="lazy"
-            width="480" height="1066">
-          <figcaption data-i18n="ist_shot5">Potrivește cuvintele cu imaginile</figcaption>
+          <img src="/assets/istetel/shot-sudoku.jpg" alt="Sudoku cu imagini de animale" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot5">Sudoku cu imagini, pe trei niveluri</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-missing-letter.jpg" alt="Exercițiu: ce literă lipsește" loading="lazy"
-            width="480" height="1066">
-          <figcaption data-i18n="ist_shot6">Ce literă lipsește?</figcaption>
+          <img src="/assets/istetel/shot-album.jpg" alt="Albumul cu stickere" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot6">Un sticker pentru fiecare lecție nouă</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-math-web.jpg" alt="Exercițiu de matematică: completează cercurile goale"
-            loading="lazy" width="480" height="1066">
-          <figcaption data-i18n="ist_shot7">Matematică vizuală, cu tastatură proprie</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="/assets/istetel/shot-math-topics.jpg"
-            alt="Capitolele de matematică: fracții, numere romane, ordinea operațiilor" loading="lazy" width="480"
-            height="1043">
-          <figcaption data-i18n="ist_shot8">De la numărat la ordinea operațiilor</figcaption>
+          <img src="/assets/istetel/shot-shop.jpg" alt="Magazinul mascotei, cu haine și fundaluri" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot7">Haine pentru mascotă, cumpărate cu stele</figcaption>
         </figure>
       </div>
     </div>
@@ -848,8 +835,7 @@
         <div class="svc reveal">
           <div class="svc-ico">🛡️</div>
           <h3 data-i18n="ist_f2_title">Sigur pentru copii</h3>
-          <p data-i18n="ist_f2_desc">Fără conturi, fără reclame, fără cumpărături în aplicație, fără colectare de date.
-            Deloc.</p>
+          <p data-i18n="ist_f2_desc">Fără conturi, fără reclame, fără cumpărături în aplicație, fără colectare de date. Linkurile care ies din aplicație sunt doar în secțiunea pentru părinți.</p>
         </div>
         <div class="svc reveal">
           <div class="svc-ico">🌍</div>
@@ -859,7 +845,7 @@
         <div class="svc reveal">
           <div class="svc-ico">🔊</div>
           <h3 data-i18n="ist_f4_title">Atinge și ascultă</h3>
-          <p data-i18n="ist_f4_desc">Fiecare cuvânt se aude. Poți alege chiar și vocea, din cele instalate pe telefon sau tabletă.</p>
+          <p data-i18n="ist_f4_desc">Fiecare cuvânt se aude. Poți alege și vocea, din cele disponibile pe telefon sau tabletă.</p>
         </div>
         <div class="svc reveal">
           <div class="svc-ico">🧠</div>
@@ -872,14 +858,34 @@
           <p data-i18n="ist_f6_desc">Exerciții generate la nesfârșit, mai ales la operațiile care îi ies mai greu.</p>
         </div>
         <div class="svc reveal">
-          <div class="svc-ico">🔥</div>
-          <h3 data-i18n="ist_f7_title">Stele și zile la rând</h3>
-          <p data-i18n="ist_f7_desc">Stele pentru fiecare lecție și o serie care crește dacă copilul revine în fiecare zi. Fără presiune, doar motivație.</p>
+          <div class="svc-ico">📖</div>
+          <h3 data-i18n="ist_f9_title">Povești</h3>
+          <p data-i18n="ist_f9_desc">12 povești scurte, ilustrate și citite cu voce tare, cu traducerea la o atingere și întrebări la final.</p>
         </div>
         <div class="svc reveal">
-          <div class="svc-ico">🌗</div>
-          <h3 data-i18n="ist_f8_title">Temă luminoasă sau întunecată</h3>
-          <p data-i18n="ist_f8_desc">Urmează setarea telefonului sau o alegi tu — utilă seara, înainte de culcare.</p>
+          <div class="svc-ico">✍️</div>
+          <h3 data-i18n="ist_f10_title">Scris cu degetul</h3>
+          <p data-i18n="ist_f10_desc">Copilul trasează literele și cifrele pe ecran, linie cu linie, în ordinea corectă.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-ico">🎮</div>
+          <h3 data-i18n="ist_f11_title">Jocuri ca recompensă</h3>
+          <p data-i18n="ist_f11_desc">X și 0, patru în linie, memorie, sudoku, labirint, avioane, șarpele și „Repetă șirul”. Se deschid în ziua în care copilul termină o lecție.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-ico">💪</div>
+          <h3 data-i18n="ist_f12_title">Antrenamentul zilei</h3>
+          <p data-i18n="ist_f12_desc">Opt întrebări pe zi, din cuvintele și operațiile greșite și din lecțiile terminate.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-ico">🔥</div>
+          <h3 data-i18n="ist_f7_title">Stele, stickere și zile la rând</h3>
+          <p data-i18n="ist_f7_desc">Fiecare lecție aduce stele, iar prima terminare aduce un sticker în album. Cu stelele, copilul îmbracă mascota. Fără bani reali.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-ico">👧</div>
+          <h3 data-i18n="ist_f13_title">Până la 4 copii</h3>
+          <p data-i18n="ist_f13_desc">Fiecare are profilul lui, cu mascotă și progres separat. Numele e opțional și rămâne pe dispozitiv.</p>
         </div>
       </div>
     </div>
@@ -899,7 +905,7 @@
           <div class="subj-head"><span class="ico">🔤</span>
             <h3 data-i18n="ist_subj_en_title">Limbi străine</h3>
           </div>
-          <p class="subj-meta" data-i18n="ist_subj_en_meta">35 de teme · engleză și spaniolă</p>
+          <p class="subj-meta" data-i18n="ist_subj_en_meta">45 de teme · română, engleză și spaniolă</p>
           <p class="subj-lead" data-i18n="ist_subj_en_lead">Fiecare temă începe cu cartonașe în două limbi, apoi trece la exerciții: ascultare, ortografie, traducere, propoziții.</p>
           <div class="chips">
             <span class="chip" data-i18n="ist_t_alphabet">Alfabet</span>
@@ -927,6 +933,16 @@
             <span class="chip" data-i18n="ist_t_adjectives">Adjective</span>
             <span class="chip" data-i18n="ist_t_opposites">Contrarii</span>
             <span class="chip" data-i18n="ist_t_space">Spațiu</span>
+            <span class="chip" data-i18n="ist_t_stories">Povești</span>
+            <span class="chip" data-i18n="ist_t_writing">Scriem litere</span>
+            <span class="chip" data-i18n="ist_t_routine">Rutina zilnică</span>
+            <span class="chip" data-i18n="ist_t_hobbies">Timp liber</span>
+            <span class="chip" data-i18n="ist_t_where">Unde este?</span>
+            <span class="chip" data-i18n="ist_t_questions">Întrebări</span>
+            <span class="chip" data-i18n="ist_t_travel">Călătorii</span>
+            <span class="chip" data-i18n="ist_t_health">Sănătate</span>
+            <span class="chip" data-i18n="ist_t_env">Mediul înconjurător</span>
+            <span class="chip" data-i18n="ist_t_tech">Tehnologie</span>
             <span class="chip chip-grad" data-i18n="ist_t_world">Țări și steaguri · 6 continente</span>
           </div>
         </div>
@@ -934,11 +950,12 @@
           <div class="subj-head"><span class="ico">➕</span>
             <h3 data-i18n="ist_subj_ma_title">Matematică</h3>
           </div>
-          <p class="subj-meta" data-i18n="ist_subj_ma_meta">39 de teme</p>
-          <p class="subj-lead" data-i18n="ist_subj_ma_lead">Temele sunt grupate în Bazele, Operații, Geometrie, Măsurători și Provocări — se deblochează în ritmul copilului.</p>
+          <p class="subj-meta" data-i18n="ist_subj_ma_meta">40 de teme</p>
+          <p class="subj-lead" data-i18n="ist_subj_ma_lead">Temele sunt grupate în Bazele, Operații, Geometrie, Măsurători și Provocări. Cele prea grele pentru vârsta aleasă stau deoparte, la „Pentru mai târziu”, dar nimic nu e blocat.</p>
           <div class="chips">
             <span class="chip chip-grad" data-i18n="ist_g_basics">Bazele</span>
             <span class="chip" data-i18n="ist_t_counting">Numărare</span>
+            <span class="chip" data-i18n="ist_t_digits">Scriem cifre</span>
             <span class="chip" data-i18n="ist_t_compare">Compară</span>
             <span class="chip" data-i18n="ist_t_numwords">Numere în litere</span>
             <span class="chip" data-i18n="ist_t_parity">Pare și impare</span>
@@ -1034,7 +1051,7 @@
         </details>
         <details>
           <summary data-i18n="ist_q2">Pentru ce vârstă e potrivită aplicația?</summary>
-          <p data-i18n="ist_a2">Aproximativ 4–10 ani. Primele teme sunt potrivite pentru preșcolari care recunosc imagini, iar temele de la final (fracții, ordinea operațiilor, numere romane) acoperă clasele primare.</p>
+          <p data-i18n="ist_a2">Aproximativ 4–10 ani. La prima pornire alegi grupa de vârstă: 4–6, 6–8 sau 8–10 ani. Temele mai grele se mută la „Pentru mai târziu”, dar rămân deschise.</p>
         </details>
         <details>
           <summary data-i18n="ist_q3">Are nevoie de internet?</summary>
@@ -1070,7 +1087,7 @@
     <div class="wrap ist-cta">
       <div class="reveal">
         <h2 data-i18n-html="ist_cta_title_html">Descarcă <span class="grad">Istețel</span></h2>
-        <p data-i18n="ist_cta_sub">Pe iPhone, iPad și Android, cu ecran adaptat pe tablete. O singură plată, fără cont, fără reclame — doar lecții.</p>
+        <p data-i18n="ist_cta_sub">Pe iPhone, iPad și Android, cu ecran adaptat pe tablete. O singură plată, fără cont, fără reclame.</p>
         <div class="ist-actions">
           <a class="store-badge" href="https://apps.apple.com/ro/app/iste%C8%9Bel-english-math/id6785068602"
             target="_blank" rel="noopener" data-i18n-aria="ist_store_apple_aria" aria-label="Descarcă din App Store (se deschide într-o filă nouă)">
