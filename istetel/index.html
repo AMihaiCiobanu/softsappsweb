@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-i18n="ist_meta_title">Istețel: Limbi străine și Mate — engleză, spaniolă | SoftApps</title>
   <meta name="description" data-i18n-content="ist_meta_desc"
-    content="Istețel: engleză, spaniolă și matematică pentru copii, în română, engleză sau spaniolă. Peste 60 de tipuri de exerciții. Merge offline, fără conturi și fără reclame.">
+    content="Istețel: engleză, spaniolă, română și matematică pentru copii de la 4 la 12 ani, cu povești și 26 de jocuri. Merge offline, fără cont și fără reclame.">
   <meta name="theme-color" content="#05070f">
 
   <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
   <meta property="og:locale:alternate" content="es_ES">
   <meta property="og:title" content="Istețel: Limbi străine și Mate — engleză, spaniolă, matematică">
   <meta property="og:description"
-    content="Aplicație educativă offline pentru copii: engleză, spaniolă și matematică, în română, engleză sau spaniolă. Peste 60 de tipuri de exerciții. Fără conturi, fără reclame.">
+    content="Istețel: engleză, spaniolă, română și matematică pentru copii de la 4 la 12 ani, cu povești și 26 de jocuri. Merge offline, fără cont și fără reclame.">
   <meta property="og:url" content="https://softsapps.com/istetel/">
   <meta property="og:image" content="https://softsapps.com/assets/istetel/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -37,13 +37,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "Istețel: Limbi străine și Mate",
-    "alternateName": ["Istețel: Languages & Math", "Istețel: Idiomas y Mates"],
+    "alternateName": ["Istețel: Învață prin joacă", "Istetel: Learn Through Play", "Istetel: Aprende jugando"],
     "applicationCategory": "EducationalApplication",
     "applicationSubCategory": "Education",
     "operatingSystem": "iOS, Android",
     "url": "https://softsapps.com/istetel/",
     "image": "https://softsapps.com/assets/istetel/og-image.png",
-    "description": "Aplicație educativă offline pentru copii. Engleză, spaniolă și matematică, în română, engleză sau spaniolă, cu peste 60 de tipuri de exerciții. Fără conturi, fără reclame, fără urmărire.",
+    "description": "Engleză, spaniolă, română și matematică, prin joacă. Lecții scurte, povești, jocuri și mascote pentru copii de la 4 la 12 ani. Complet offline, fără cont și fără reclame.",
     "inLanguage": ["ro", "en", "es"],
     "typicalAgeRange": "4-12",
     "isFamilyFriendly": true,
@@ -52,11 +52,11 @@
       "https://play.google.com/store/apps/details?id=com.softappsSRL.istetel"
     ],
     "screenshot": [
-      "https://softsapps.com/assets/istetel/shot-home.jpg",
-      "https://softsapps.com/assets/istetel/shot-story.jpg",
-      "https://softsapps.com/assets/istetel/shot-sudoku.jpg",
-      "https://softsapps.com/assets/istetel/shot-shop.jpg",
-      "https://softsapps.com/assets/istetel/shot-garden.jpg"
+      "https://softsapps.com/assets/istetel/shot-home-ro.webp",
+      "https://softsapps.com/assets/istetel/shot-story-ro.webp",
+      "https://softsapps.com/assets/istetel/shot-sudoku-ro.webp",
+      "https://softsapps.com/assets/istetel/shot-shop-ro.webp",
+      "https://softsapps.com/assets/istetel/shot-garden-ro.webp"
     ],
     "publisher": { "@id": "https://softsapps.com/#organization" },
     "author": { "@id": "https://softsapps.com/#organization" },
@@ -178,6 +178,10 @@
             if (src.getAttribute("srcset") !== next) src.setAttribute("srcset", next);
           });
           var img = pic.querySelector("img"), url = "/assets/istetel/" + name + "-" + lang + "-" + w[w.length - 1] + ".webp";
+          if (img.getAttribute("src") !== url) img.setAttribute("src", url);
+        });
+        document.querySelectorAll("img[data-shot]").forEach(function (img) {
+          var url = "/assets/istetel/shot-" + img.getAttribute("data-shot") + "-" + lang + ".webp";
           if (img.getAttribute("src") !== url) img.setAttribute("src", url);
         });
       };
@@ -704,7 +708,7 @@
       <img class="ist-icon" src="/assets/portfolio/istetel-icon.png" alt="Istețel" width="256" height="256">
       <span class="badge-live-pill" data-i18n="ist_badge">Disponibilă în App Store și Google Play</span>
       <h1 data-i18n-html="ist_title_html">Istețel — <span class="grad">limbi străine și matematică pentru copii</span></h1>
-      <p class="hero-sub" data-i18n="ist_sub">Engleză, spaniolă, matematică. Lecții scurte, ca un joc. Complet offline, fără conturi, fără reclame, fără urmărire.</p>
+      <p class="hero-sub" data-i18n="ist_sub">Engleză, spaniolă, română și matematică, prin joacă. Lecții scurte, povești, jocuri și mascote pentru copii de la 4 la 12 ani. Complet offline, fără cont și fără reclame.</p>
 
       <div class="courses">
         <p class="courses-label" data-i18n="ist_courses_label">Aplicația e în română, engleză și spaniolă. Orice combinație merge, oricând:</p>
@@ -788,38 +792,55 @@
       </div>
       <div class="shots reveal" tabindex="0" role="region" data-i18n-aria="ist_shots_aria" aria-label="Capturi de ecran Istețel">
         <figure class="shot">
-          <img src="/assets/istetel/shot-home.jpg" alt="Ecranul principal cu mascota și temele" loading="lazy" width="480" height="1044">
+          <img data-shot="home" src="/assets/istetel/shot-home-ro.webp" data-i18n-alt="ist_shot1_alt" alt="Ecranul principal, cu mascota și temele" loading="lazy" width="480" height="1044">
           <figcaption data-i18n="ist_shot1">Teme, seria de zile și mascota copilului</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-story.jpg" alt="Poveste ilustrată, cu propoziția în engleză" loading="lazy" width="480" height="1044">
+          <img data-shot="story" src="/assets/istetel/shot-story-ro.webp" data-i18n-alt="ist_shot2_alt" alt="Poveste ilustrată, cu propoziția în limba învățată" loading="lazy" width="480" height="1044">
           <figcaption data-i18n="ist_shot2">Povești ilustrate, citite cu voce tare</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-write.jpg" alt="Exercițiu: scrie litera cu degetul" loading="lazy" width="480" height="1044">
+          <img data-shot="write" src="/assets/istetel/shot-write-ro.webp" data-i18n-alt="ist_shot3_alt" alt="Exercițiu: litera se scrie cu degetul" loading="lazy" width="480" height="1044">
           <figcaption data-i18n="ist_shot3">Literele se scriu cu degetul</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-games.jpg" alt="Lista de jocuri" loading="lazy" width="480" height="1044">
+          <img data-shot="percent" src="/assets/istetel/shot-percent-ro.webp" data-i18n-alt="ist_shot9_alt" alt="Exercițiu cu procente: 25% din 80" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot9">Peste 10 ani: procente, ecuații, puteri</figcaption>
+        </figure>
+        <figure class="shot">
+          <img data-shot="games" src="/assets/istetel/shot-games-ro.webp" data-i18n-alt="ist_shot4_alt" alt="Lista de jocuri" loading="lazy" width="480" height="1044">
           <figcaption data-i18n="ist_shot4">Jocuri, după o lecție terminată</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-sudoku.jpg" alt="Sudoku cu imagini" loading="lazy" width="480" height="1044">
+          <img data-shot="garden" src="/assets/istetel/shot-garden-ro.webp" data-i18n-alt="ist_shot8_alt" alt="Jocul „Grădina”, cu plante așezate pe rânduri" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot8">„Grădina”: umpli un rând și culegi recolta</figcaption>
+        </figure>
+        <figure class="shot">
+          <img data-shot="ball" src="/assets/istetel/shot-ball-ro.webp" data-i18n-alt="ist_shot10_alt" alt="Jocul „Rostogolește bila”: labirint cu stele" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot10">„Rostogolește bila”: înclini ecranul sau folosești degetul</figcaption>
+        </figure>
+        <figure class="shot">
+          <img data-shot="detective" src="/assets/istetel/shot-detective-ro.webp" data-i18n-alt="ist_shot11_alt" alt="Jocul „Micul detectiv”: șase mascote și un indiciu" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot11">„Micul detectiv”: indicii în limba învățată</figcaption>
+        </figure>
+        <figure class="shot">
+          <img data-shot="sudoku" src="/assets/istetel/shot-sudoku-ro.webp" data-i18n-alt="ist_shot5_alt" alt="Sudoku cu imagini" loading="lazy" width="480" height="1044">
           <figcaption data-i18n="ist_shot5">Sudoku cu imagini, pe trei niveluri</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-album.jpg" alt="Albumul cu stickere" loading="lazy" width="480" height="1044">
+          <img data-shot="album" src="/assets/istetel/shot-album-ro.webp" data-i18n-alt="ist_shot6_alt" alt="Albumul cu stickere" loading="lazy" width="480" height="1044">
           <figcaption data-i18n="ist_shot6">Un sticker pentru fiecare lecție nouă</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-shop.jpg" alt="Magazinul mascotei, cu haine și fundaluri" loading="lazy" width="480" height="1044">
+          <img data-shot="shop" src="/assets/istetel/shot-shop-ro.webp" data-i18n-alt="ist_shot7_alt" alt="Magazinul mascotei, cu haine și fundaluri" loading="lazy" width="480" height="1044">
           <figcaption data-i18n="ist_shot7">Haine pentru mascotă, cumpărate cu stele</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/istetel/shot-garden.jpg" alt="Jocul „Grădina”, cu plante așezate în grădină" loading="lazy" width="480" height="1044">
-          <figcaption data-i18n="ist_shot8">„Grădina”: umpli un rând și culegi recolta</figcaption>
+          <img data-shot="grownup" src="/assets/istetel/shot-grownup-ro.webp" data-i18n-alt="ist_shot12_alt" alt="Lista de jocuri pentru părinți" loading="lazy" width="480" height="1044">
+          <figcaption data-i18n="ist_shot12">Opțiunea „Mari”: jocuri mai calme, pentru părinți</figcaption>
         </figure>
       </div>
+      <script>istSwapPics(istPickLang())</script>
     </div>
   </section>
 
@@ -875,7 +896,7 @@
         <div class="svc reveal">
           <div class="svc-ico">🎮</div>
           <h3 data-i18n="ist_f11_title">Jocuri ca recompensă</h3>
-          <p data-i18n="ist_f11_desc">26 de jocuri: șah, table, sudoku, 2048, „Grădina”, „Micul detectiv” și altele. Șase se joacă și în doi, iar trei sunt doar pentru cei mari. Se deschid în ziua în care copilul termină o lecție.</p>
+          <p data-i18n="ist_f11_desc">26 de jocuri, de la șah și sudoku la „Grădina” și „Micul detectiv”. Se deschid în ziua în care copilul termină o lecție, așa că întâi se învață.</p>
         </div>
         <div class="svc reveal">
           <div class="svc-ico">💪</div>
@@ -1010,6 +1031,47 @@
         <div>
           <h3 data-i18n="ist_upd_title">Lecții noi, periodic</h3>
           <p data-i18n="ist_upd_desc">Adăugăm periodic teme și lecții noi la matematică și la limbile din aplicație, prin actualizări. Sunt incluse în plata inițială, nu se cumpără separat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMES -->
+  <section id="games">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="ist_games_eyebrow">Jocuri</span>
+        <h2 data-i18n-html="ist_games_title_html">26 de jocuri, <span class="grad">ca recompensă</span></h2>
+        <p data-i18n="ist_games_sub">Se deschid în ziua în care copilul termină o lecție cu exerciții. Jocurile mai grele au regulile explicate pe scurt, fiecare joc are buton de sunet, iar recordurile rămân pe dispozitiv.</p>
+      </div>
+      <div class="ist-feats">
+        <div class="svc reveal">
+          <div class="svc-ico">♟️</div>
+          <h3 data-i18n="ist_game1_title">Cu mascota sau în doi</h3>
+          <p data-i18n="ist_game1_desc">X și 0, Patru în linie, Dame, Șah, Table și Pătrățele.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-ico">🧩</div>
+          <h3 data-i18n="ist_game2_title">Logică și memorie</h3>
+          <p data-i18n="ist_game2_desc">Sudoku, Labirint, Codul secret, Mascota robot, Micul detectiv, Împinge cutiile, Memorie și Repetă șirul.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-ico">🔢</div>
+          <h3 data-i18n="ist_game3_title">Numere și cuvinte</h3>
+          <p data-i18n="ist_game3_desc">Cuvinte din litere, Ținta de calcul, 2048 și Sparge baloanele.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-ico">🎯</div>
+          <h3 data-i18n="ist_game4_title">Îndemânare și strategie</h3>
+          <p data-i18n="ist_game4_desc">Șarpele, Avioane, Turnul de cuburi, Grădina și Rostogolește bila.</p>
+        </div>
+      </div>
+
+      <div class="updates reveal">
+        <span class="ico">☕</span>
+        <div>
+          <h3 data-i18n="ist_games_adult_title">Un extra pentru părinți</h3>
+          <p data-i18n="ist_games_adult_desc">Cu opțiunea „Mari”, 20 de jocuri au un aspect mai calm, iar unele au și nivelul Expert. Trei sunt doar aici: Solitaire, Câmpul minat și Cuvântul ascuns. Fără mize și fără bani.</p>
         </div>
       </div>
     </div>
